@@ -21,6 +21,8 @@ are understood. This makes some releases slower; that is accepted.
 
 ## 3. Self-custody
 
+Atmos Wallet is in development. The custody principles below are design requirements the product must meet before any release — they describe the target, not a shipped guarantee.
+
 Where money or keys are involved, the design goal is that no single
 service — including ours — can move a user's assets on its own. Services
 act as coordinators and watchers. Signing authority stays with the user,
